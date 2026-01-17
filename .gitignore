@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+apikey.py
+.env
+*.mp3
+*.wav
